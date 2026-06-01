@@ -1,0 +1,3 @@
+# Place your CSV files here for local development.
+# Files are loaded via the sidebar file uploader at runtime.
+# Do NOT commit real data files to version control.
